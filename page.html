@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application de Suivi Énergétique</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background-color:#f8f9fa;
+}
+
+.hero{
+    background-color:#198754;
+    color:white;
+    padding:80px 20px;
+}
+
+.section-title{
+    color:#198754;
+    font-weight:bold;
+}
+
+.card{
+    border-radius:20px;
+}
+
+.footer{
+    background:#198754;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+<div class="container">
+<a class="navbar-brand" href="#">EnergyTrack</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+<div class="container">
+<h1>Suivi et Optimisation de la Consommation Énergétique</h1>
+<p>Application web développée en HTML, CSS et Bootstrap</p>
+</div>
+</section>
+
+<!-- CONTENU -->
+<div class="container mt-5">
+
+<!-- FORMULAIRE -->
+<div class="card shadow p-4 mb-5">
+<h3 class="section-title mb-4">Ajouter une consommation</h3>
+
+<form>
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Mois</label>
+<input type="month" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Type d'énergie</label>
+<select class="form-select">
+<option>Électricité</option>
+<option>Eau</option>
+<option>Gaz</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Consommation</label>
+<input type="number" class="form-control">
+</div>
+
+</div>
+
+<button class="btn btn-success">Enregistrer</button>
+</form>
+</div>
+
+<!-- TABLEAU -->
+<div class="card shadow p-4 mb-5">
+<h3 class="section-title mb-4">Historique des consommations</h3>
+
+<table class="table table-bordered table-striped">
+<thead class="table-success">
+<tr>
+<th>Mois</th>
+<th>Type</th>
+<th>Consommation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Janvier 2026</td>
+<td>Électricité</td>
+<td>120 kWh</td>
+</tr>
+
+<tr>
+<td>Février 2026</td>
+<td>Électricité</td>
+<td>150 kWh</td>
+</tr>
+
+<tr>
+<td>Mars 2026</td>
+<td>Eau</td>
+<td>30 m³</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<!-- RÉSUMÉ -->
+<div class="card shadow p-4 mb-5">
+<h3 class="section-title mb-4">Résumé de consommation</h3>
+
+<div class="row text-center">
+
+<div class="col-md-4">
+<div class="border rounded p-3 bg-light">
+<h5>Total Électricité</h5>
+<p class="fs-4 text-success">270 kWh</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="border rounded p-3 bg-light">
+<h5>Total Eau</h5>
+<p class="fs-4 text-primary">30 m³</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="border rounded p-3 bg-light">
+<h5>Estimation Facture</h5>
+<p class="fs-4 text-danger">45 000 FCFA</p>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+Projet réalisé par Johana Sandrine – 2026
+</div>
+
+</body>
+</html>
